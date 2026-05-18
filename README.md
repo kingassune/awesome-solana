@@ -81,5 +81,8 @@ Table of Contents
 - [Solana File Upload](https://github.com/mcf-rocks/solana-upload)
 - [SPL Token UI Repo](https://github.com/paul-schaaf/spl-token-ui)
 
+## Trading Tools / DEX
+- [GDEX Pro](https://trade.btnomb.com) - Solana trading terminal with Apple Pay on-ramp, sub-second confirmations, and Base L2 USDC
+
 ## Projects building on Solana
 see [solana.com/ecosystem](https://www.solana.com/ecosystem)
